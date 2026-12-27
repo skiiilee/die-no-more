@@ -19,7 +19,7 @@ Related: `docs/stage2/04-data-sources.md`, ADR-0003 D13, ADR-0004 D5, `docs/09-d
 - **확정(2026-11-18, 사용자 결정): 제공자는 Google Gemini API, 모델은 `gemini-3.5-flash-lite`, 무료 등급만 사용한다.**
   - `CARE_AI_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai`
   - `CARE_AI_MODEL=gemini-3.5-flash-lite`
-- 무료 등급은 학습 사용에 동의하는 조건이다. 우리 앱이 보내는 것은 학명 같은 공개 정보뿐이다. 결제를 연결하면 무료 등급 대신 유료 단가가 적용된다(이 ADR은 유료 전환을 정하지 않는다).
+- 무료 등급은 학습 사용에 동의하는 조건이다. 우리 앱이 보내는 것은 학명 같은 공개 정보뿐이다. (관리 정보 보완 호출에 한함. S07-B 건강 점검 설명은 [ADR-0006](ADR-0006-health-check-ai-explanation.md) D2·D6에 따라 고른 증상과 사용자가 요청마다 동의한 사진을 같은 엔드포인트로 보낸다.) 결제를 연결하면 무료 등급 대신 유료 단가가 적용된다(이 ADR은 유료 전환을 정하지 않는다).
 - 호출 한도와 약관 세부 내용은 ADR에 적지 않는다. 필요할 때 제공자 공식 문서에서 확인한다.
 
 ### D2. 호출 시점과 횟수

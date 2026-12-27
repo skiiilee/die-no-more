@@ -25,6 +25,7 @@ Related: ADR-0001, ADR-0002, `docs/stage2/*`, `docs/08-functional-review.md` §6
 MVP에서 **채택하지 않는다.** 추천(F10)은 결정적 규칙과 출처 표시만 쓴다. 다시 도입하려면 새 ADR이 필요하다.
 
 > 2026-11-18: [ADR-0005](ADR-0005-ai-care-reference.md)가 관리 정보 보완에 한해 이 결정을 대체한다. 추천 설명에는 여전히 적용된다.
+> 2026-11-22: [ADR-0006](ADR-0006-health-check-ai-explanation.md)가 S07-B 건강 점검 결과 설명에 한해 이 결정을 대체한다.
 
 ### D4. 사진 형식·용량 (F02, F05)
 - 1회 1~5장. 허용 형식: JPEG, PNG, WebP. HEIC는 브라우저가 JPEG로 바꿔 주는 경우만 받고, 그렇지 않으면 "JPEG로 다시 선택해 주세요"를 안내한다.
